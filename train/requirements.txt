@@ -1,0 +1,8 @@
+# Dependency buat script lokal di folder train/
+# Install sekali:  pip install -r requirements.txt
+
+ultralytics>=8.3.0
+openvino>=2024.0.0
+nncf>=2.9.0
+opencv-python>=4.8.0
+pyyaml>=6.0

@@ -1,0 +1,19 @@
+# Contoh data.yaml untuk export INT8 (train_int8.py / train_16.py).
+#
+# Cara pakai:
+#   1. Ekstrak data.zip dari Roboflow ke folder ini, ATAU
+#   2. Copy file ini jadi data.yaml lalu sesuaikan path di bawah.
+#
+# Path dihitung relatif terhadap posisi file data.yaml ini.
+# Struktur hasil ekstrak data.zip:
+#   train/images, train/labels, valid/images, valid/labels, test/...
+#
+# Kalau hasil ekstrak ada di folder lain, tulis path absolut, misal:
+#   train: D:/dataset/pole/train/images
+
+train: ./train/images
+val: ./valid/images
+test: ./test/images
+
+nc: 2
+names: ['green_pole', 'red_pole']
